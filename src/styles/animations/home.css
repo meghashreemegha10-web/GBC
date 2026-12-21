@@ -1,0 +1,103 @@
+/* Home (/) — Continuous Ken Burns hero drift, bold staggered entrance & glowing CTA */
+body[data-page-anim="home-rise"] main {
+  animation: homeMainEnter 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="home-rise"] .hero-media {
+  animation: homeKenBurns 18s ease-in-out infinite alternate;
+}
+
+body[data-page-anim="home-rise"] .hero-content>* {
+  animation: homeFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="home-rise"] .hero-content>*:nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+body[data-page-anim="home-rise"] .hero-content>*:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+body[data-page-anim="home-rise"] .hero-content>*:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+body[data-page-anim="home-rise"] .hero-content>*:nth-child(4) {
+  animation-delay: 0.44s;
+}
+
+body[data-page-anim="home-rise"] .hero-content>*:nth-child(5) {
+  animation-delay: 0.56s;
+}
+
+body[data-page-anim="home-rise"] .hero-content>*:nth-child(6) {
+  animation-delay: 0.68s;
+}
+
+body[data-page-anim="home-rise"] .hero-actions .btn-gold {
+  animation: homeCtaGlow 3.2s ease-in-out 1s infinite;
+}
+
+body[data-page-anim="home-rise"] .reveal:not(.is-visible) {
+  transform: translateY(44px);
+  transition-duration: 0.85s;
+}
+
+@keyframes homeMainEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes homeKenBurns {
+  0% {
+    transform: scale(1.02);
+  }
+
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes homeFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(36px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes homeCtaGlow {
+
+  0%,
+  100% {
+    box-shadow: 0 8px 22px rgba(201, 162, 39, 0.28);
+  }
+
+  50% {
+    box-shadow: 0 12px 32px rgba(201, 162, 39, 0.56);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body[data-page-anim="home-rise"] main,
+  body[data-page-anim="home-rise"] .hero-media,
+  body[data-page-anim="home-rise"] .hero-content>*,
+  body[data-page-anim="home-rise"] .hero-actions .btn-gold {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

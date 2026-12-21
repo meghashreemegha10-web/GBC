@@ -1,0 +1,357 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import '../styles/animations/properties.css';
+
+const evaluationPillars = [
+  {
+    tag: 'Plots & Layouts',
+    title: 'Clear Title & Khata Checks',
+    body: 'We verify DC Conversion orders, Individual E-Khata extracts, BBMP limits, and road-width demarcations before every booking.',
+  },
+  {
+    tag: 'Apartments & Ready Homes',
+    title: 'Usable Space & Blueprints',
+    body: 'Compare exact super built-up areas, room dimensions, ventilation ducts, and BBMP approvals directly on the project plan.',
+  },
+  {
+    tag: 'Build-Ready Support',
+    title: 'Plot to Home Construction',
+    body: 'Buying a residential plot? Pair your site with our transparent Standard, Classic, or Premium construction packages.',
+  },
+];
+---
+
+<BaseLayout
+  title="Properties — Global Brand Creaters"
+  description="Active plots and apartments across Bengaluru — Suragajakkanahalli, Mylasandra, Druthi Nice City, VRS Pearl & VRS Sunshine 3BHK, and Kanakapura Road ready-to-move flats."
+>
+  <PageHero
+    current="Properties"
+    eyebrow="Active Projects Across Bengaluru"
+    title="Verified plots, ready-to-move flats, and 3BHK residences."
+    lead="Concise key specs, approved layouts, floor plans, and actual site visuals — click any image or blueprint to inspect in full detail."
+    image="/images/property-completed-villa.jpg"
+    imageAlt="Completed Bengaluru stone-clad independent home with paved driveway and neighborhood trees"
+  />
+
+  <section class="section" aria-label="Featured property portfolio">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Current Plots &amp; Residential Inventory</h2>
+        <p class="section-lead">
+          Each listing pairs the key location, pricing, and approval milestones with verified project photos and
+          floor plans.
+        </p>
+      </div>
+
+      <div class="projects-stack">
+        <!-- 1. Suragajakkanahalli -->
+        <article class="project-showcase-card reveal" id="suragajakkanahalli">
+          <div class="project-media-col">
+            <div class="project-media-pair">
+              <figure class="project-figure" data-lightbox>
+                <img
+                  src="/images/projects/suragajakkanahalli-road.jpg"
+                  alt="Suragajakkanahalli site wide concrete internal road with avenue trees and boundary stones"
+                  loading="lazy"
+                />
+                <figcaption><span>Concrete Internal Avenue</span><em>Site Photo</em></figcaption>
+              </figure>
+              <figure class="project-figure" data-lightbox>
+                <img
+                  src="/images/projects/suragajakkanahalli-avenue.jpg"
+                  alt="Suragajakkanahalli plotted development road with electric poles and plot markers"
+                  loading="lazy"
+                />
+                <figcaption><span>Plot Demarcation &amp; Power</span><em>Actual Site</em></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-meta-row">
+              <span class="project-price-pill">₹3,999 / sq ft</span>
+              <span class="detail-tag">DC Conversion</span>
+              <span class="detail-tag">Individual E-Khata</span>
+            </div>
+            <h3>Suragajakkanahalli Residential Plots</h3>
+            <p class="project-location-line">Anekal – Jigani Corridor, South-East Bengaluru</p>
+            <ul class="project-facts">
+              <li><strong>Status:</strong> Ready for Registration &amp; Immediate Construction</li>
+              <li><strong>Site Infrastructure:</strong> Wide concrete internal roads, avenue plantation, compound wall, plot numbers &amp; power poles</li>
+              <li><strong>Connectivity:</strong> ~5 km Anekal, ~6 km Jigani, ~10 km Bommasandra Metro (Yellow Line), ~13 km Electronic City</li>
+              <li><strong>Nearby Landmarks:</strong> IIM-B Jigani Campus, S-VYASA, Narayana Health City &amp; BMTC 365P route</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-gold btn-sm" href="/contact">Book Site Visit</a>
+              <a class="btn btn-outline-dark btn-sm" href="/packages">View Build Packages</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Mylasandra -->
+        <article class="project-showcase-card reverse has-portrait-plan reveal" id="mylasandra">
+          <div class="project-media-col">
+            <figure class="project-figure is-plan-fit" data-lightbox>
+              <img
+                src="/images/projects/mylasandra-layout-plan.png"
+                alt="Mylasandra 10-site layout plan showing 30x50 ft plots and 25 ft and 50 ft connecting roads"
+                loading="lazy"
+              />
+              <figcaption><span>Mylasandra Layout Plan</span><em>Click to Zoom</em></figcaption>
+            </figure>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-meta-row">
+              <span class="project-price-pill">₹7,999 / sq ft</span>
+              <span class="detail-tag">BBMP Limits</span>
+              <span class="detail-tag">Individual E-Khata</span>
+            </div>
+            <h3>Mylasandra Residential Sites</h3>
+            <p class="project-location-line">Mylasandra Road / Beguru, South Bengaluru</p>
+            <ul class="project-facts">
+              <li><strong>Road Access:</strong> 25 ft layout road off Mylasandra Rd &amp; 50 ft link toward Bannerghatta Rd; direct NICE Road access</li>
+              <li><strong>Nearby Landmarks:</strong> ~3 km Singasandra / Hosa Rd Metro, ~4–5 km Electronic City, Ekya School &amp; DPS Electronic City</li>
+            </ul>
+            <div class="unit-spec-grid">
+              <div class="unit-spec-box">
+                <strong>Available Plots</strong>
+                <span>Sites 1, 2, 9 &amp; 10</span>
+                <small>4 sites open out of 10-plot gated stretch</small>
+              </div>
+              <div class="unit-spec-box">
+                <strong>Plot Dimensions</strong>
+                <span>30 × 50 ft (1,500 sq ft)</span>
+                <small>Ready for registration &amp; home build</small>
+              </div>
+              <div class="unit-spec-box">
+                <strong>Indicative Value</strong>
+                <span>₹1,19,98,500 / site</span>
+                <small>Excl. registration &amp; statutory charges</small>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-gold btn-sm" href="/contact">Reserve a Site</a>
+              <a class="btn btn-outline-dark btn-sm" href="/map">See South Corridor Map</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Druthi Nice City -->
+        <article class="project-showcase-card reveal" id="druthi-nice-city">
+          <div class="project-media-col">
+            <div class="project-media-pair">
+              <figure class="project-figure" data-lightbox>
+                <img
+                  src="/images/projects/druthi-nice-city-road.jpg"
+                  alt="Druthi Nice City plotted layout showing graded internal road, compound wall, and skyline"
+                  loading="lazy"
+                />
+                <figcaption><span>Internal Layout &amp; Wall</span><em>Yelenahalli</em></figcaption>
+              </figure>
+              <figure class="project-figure" data-lightbox>
+                <img
+                  src="/images/projects/druthi-nice-city-gate.jpg"
+                  alt="Druthi Nice City main entrance gate and perimeter compound wall"
+                  loading="lazy"
+                />
+                <figcaption><span>Main Entrance Gate</span><em>Gated Enclave</em></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-meta-row">
+              <span class="project-price-pill">₹9,999 / sq ft</span>
+              <span class="detail-tag">DC Conversion</span>
+              <span class="detail-tag">Individual E-Khata</span>
+              <span class="detail-tag">BBMP Limits</span>
+            </div>
+            <h3>Druthi Nice City</h3>
+            <p class="project-location-line">Yelenahalli Village, Begur – Koppa Corridor</p>
+            <ul class="project-facts">
+              <li><strong>Approvals &amp; Status:</strong> DC Conversion, Individual E-Khata &amp; BBMP limits; ready for registration &amp; build</li>
+              <li><strong>Corridor Advantage:</strong> Steps from Ekya School NICE Road &amp; Begur–Koppa Road growth belt</li>
+              <li><strong>Connectivity:</strong> ~2 km to DPS &amp; BVM Global, ~4–5 km to Singasandra Metro, ~5–6 km to Electronic City</li>
+              <li><strong>Setting:</strong> Enclosed compound layout surrounded by established high-rise apartment hubs</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-gold btn-sm" href="/contact">Enquire About Druthi</a>
+              <a class="btn btn-outline-dark btn-sm" href="/packages">Explore Build Options</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. VRS Pearl & VRS Sunshine -->
+        <article class="project-showcase-card reverse reveal" id="vrs-pearl-sunshine">
+          <div class="project-media-col">
+            <div class="project-media-trio">
+              <figure class="project-figure is-portrait" data-lightbox>
+                <img
+                  src="/images/projects/vrs-pearl-elevation-1.jpg"
+                  alt="VRS Pearl & VRS Sunshine apartment exterior 3D elevation corner view"
+                  loading="lazy"
+                />
+                <figcaption><span>Exterior View 1</span><em>3D Elevation</em></figcaption>
+              </figure>
+              <figure class="project-figure is-portrait" data-lightbox>
+                <img
+                  src="/images/projects/vrs-pearl-elevation-2.jpg"
+                  alt="VRS Pearl & VRS Sunshine straight front elevation render"
+                  loading="lazy"
+                />
+                <figcaption><span>Front Facade</span><em>G+4 Design</em></figcaption>
+              </figure>
+              <figure class="project-figure is-portrait" data-lightbox>
+                <img
+                  src="/images/projects/vrs-pearl-elevation-3.jpg"
+                  alt="VRS Pearl & VRS Sunshine right perspective 3D render with balconies"
+                  loading="lazy"
+                />
+                <figcaption><span>Balcony Wing</span><em>3D Perspective</em></figcaption>
+              </figure>
+            </div>
+            <div class="project-media-pair">
+              <figure class="project-figure is-plan" data-lightbox>
+                <img
+                  src="/images/projects/vrs-pearl-floorplan.png"
+                  alt="VRS Pearl & VRS Sunshine 3BHK color floor plan showing Unit 1 (1445 sft), Unit 2 (1255 sft), and Unit 3 (1391 sft)"
+                  loading="lazy"
+                />
+                <figcaption><span>3BHK Color Floor Plan</span><em>Zoom</em></figcaption>
+              </figure>
+              <figure class="project-figure is-plan" data-lightbox>
+                <img
+                  src="/images/projects/vrs-pearl-blueprint.png"
+                  alt="VRS Pearl & VRS Sunshine architectural blueprint with exact room measurements"
+                  loading="lazy"
+                />
+                <figcaption><span>Architectural Blueprint</span><em>Zoom</em></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-meta-row">
+              <span class="project-price-pill">Starts ₹8,499 / sq ft</span>
+              <span class="detail-tag">3BHK Flats</span>
+              <span class="detail-tag">BBMP Approved</span>
+            </div>
+            <h3>VRS Pearl &amp; VRS Sunshine</h3>
+            <p class="project-location-line">3BHK Apartments • 50'-0" × 82'-7" Footprint • Lift &amp; Wide Passages</p>
+            <ul class="project-facts">
+              <li><strong>Configurations:</strong> Three distinct 3BHK layouts per floor with lift (5'0" × 5'6") and 4'0"–5'0" passages</li>
+              <li><strong>Thoughtful Plan:</strong> Every unit includes dedicated Pooja space, Utility, Balcony &amp; dual ventilated toilets</li>
+            </ul>
+            <div class="unit-spec-grid">
+              <div class="unit-spec-box">
+                <strong>Unit-1 (3 BHK)</strong>
+                <span>1,445 sq ft SBA</span>
+                <small>Living 15'4"×12', Dining 8'2"×12', Kitchen 13'×12'4", Balcony 13'×3'6"</small>
+              </div>
+              <div class="unit-spec-box">
+                <strong>Unit-2 (3 BHK)</strong>
+                <span>1,255 sq ft SBA</span>
+                <small>Living/Dining 21'4"×12'6", M.Bed 16'10"×10', Balcony 5'×6'</small>
+              </div>
+              <div class="unit-spec-box">
+                <strong>Unit-3 (3 BHK)</strong>
+                <span>1,391 sq ft SBA</span>
+                <small>Living 14'10"×12'2", M.Bed 15'6"×11'6", Utility &amp; Balcony 4'×7'10"</small>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-gold btn-sm" href="/contact">Schedule Floor Walk-Through</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Kanakapura Road / Thalaghattapura -->
+        <article class="project-showcase-card reveal" id="kanakapura-road">
+          <div class="project-media-col">
+            <div class="project-media-trio">
+              <figure class="project-figure is-plan" data-lightbox>
+                <img
+                  src="/images/projects/kanakapura-road-poster.jpg"
+                  alt="Own a Flat on Kanakapura Road — 2 & 3 BHK Ready to Move In at ₹1.2 Crore in Thalaghattapura"
+                  style="padding: 0; background: #0b0a08;"
+                  loading="lazy"
+                />
+                <figcaption><span>Summary Poster</span><em>₹1.2 Crore</em></figcaption>
+              </figure>
+              <figure class="project-figure is-portrait" data-lightbox>
+                <img
+                  src="/images/projects/kanakapura-interior-2.jpg"
+                  alt="Ready to move in flat hallway and balcony opening at Thalaghattapura"
+                  loading="lazy"
+                />
+                <figcaption><span>Hallway &amp; Balcony</span><em>Actual Unit</em></figcaption>
+              </figure>
+              <figure class="project-figure is-portrait" data-lightbox>
+                <img
+                  src="/images/projects/kanakapura-interior-3.jpg"
+                  alt="Sunlit bedroom vitrified flooring and grilled window inside Thalaghattapura flat"
+                  loading="lazy"
+                />
+                <figcaption><span>Bedroom View</span><em>Ready Home</em></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="project-info-col">
+            <div class="project-meta-row">
+              <span class="project-price-pill">₹1.2 Crore</span>
+              <span class="detail-tag">2 &amp; 3 BHK</span>
+              <span class="detail-tag">Ready to Move In</span>
+            </div>
+            <h3>Kanakapura Road Residences</h3>
+            <p class="project-location-line">Thalaghattapura, Kanakapura Road, Bengaluru</p>
+            <ul class="project-facts">
+              <li><strong>Configurations:</strong> 2 &amp; 3 BHK ready-to-move-in flats with zero construction waiting period</li>
+              <li><strong>Finishes:</strong> Gloss vitrified tile flooring, grilled safety windows, wooden door frames &amp; balcony access</li>
+              <li><strong>Connectivity:</strong> Located in Thalaghattapura on the Kanakapura Road Metro &amp; NICE Road corridor</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-gold btn-sm" href="/contact">Book Flat Viewing</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-label="Property verification checklist">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Buyer Confidence</p>
+        <h2>How we vet every project before showing it</h2>
+      </div>
+      <div class="detail-grid">
+        {evaluationPillars.map((item, idx) => (
+          <article class="detail-card reveal" data-delay={String(idx * 70)}>
+            <span class="detail-tag">{item.tag}</span>
+            <h3>{item.title}</h3>
+            <p>{item.body}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band" aria-label="Book property tour">
+    <div class="container cta-band-inner reveal">
+      <div>
+        <p class="eyebrow">Tour in person</p>
+        <h2>Compare plots and flats with a dedicated site walk</h2>
+        <p>Shortlist 2–3 properties across South or East Bengaluru and we will arrange documents and visits together.</p>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-gold" href="/contact">Arrange a Site Visit</a>
+        <a class="btn btn-outline" href="/packages">Construction Packages</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

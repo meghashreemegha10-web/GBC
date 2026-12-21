@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import '../styles/animations/moments.css';
+---
+
+<BaseLayout
+  title="Customer Purchase Moments | Global Brand Creaters Bangalore"
+  description="Handovers, family site visits, and milestone days with Global Brand Creaters across Bangalore."
+>
+  <PageHero
+    current="Moments"
+    eyebrow="Customer Purchase Moments"
+    title="Handovers & happy site days"
+    lead="From first site visit to key handover, we stay alongside families and buyers through every milestone."
+    image="/images/handover-keys-moment.jpg"
+    imageAlt="Bengaluru homebuyers receiving house keys at their finished residence entrance"
+  />
+
+  <section class="section moments">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Milestone gallery</p>
+        <h2>Site visits, registration &amp; key handovers</h2>
+        <p class="section-lead callout">
+          Representative — replace with your handover photos. These placeholders are illustrative
+          only. No customer names or project names are shown.
+        </p>
+      </div>
+      <div class="moments-grid">
+        <figure class="moment-card" data-lightbox>
+          <img
+            src="/images/handover-keys-moment.jpg"
+            alt="Key handover moment on granite porch steps"
+            width="1152"
+            height="864"
+            loading="lazy"
+          />
+          <figcaption>Key handover · Representative — replace with your handover photos</figcaption>
+        </figure>
+        <figure class="moment-card" data-lightbox>
+          <img
+            src="/images/handover-buyer-group.jpg"
+            alt="Multi-generation family walking along a residential home driveway"
+            width="1152"
+            height="864"
+            loading="lazy"
+          />
+          <figcaption>Site day · Representative — replace with your handover photos</figcaption>
+        </figure>
+        <figure class="moment-card" data-lightbox>
+          <img
+            src="/images/handover-celebration.jpg"
+            alt="Document handover outside an independent house gate in Bangalore"
+            width="1152"
+            height="864"
+            loading="lazy"
+          />
+          <figcaption>Document handover · Representative — replace with your handover photos</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--white);">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">How every purchase progresses</p>
+        <h2>What happens from site visit to handover</h2>
+        <p class="section-lead">
+          A structured, unhurried process so families can take every decision with confidence.
+        </p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-tag">Step 01</span>
+          <h3>Guided Site Walkthrough</h3>
+          <p>
+            See the physical plot or home in person, inspect surrounding roads and boundaries, and
+            compare realistic options in your preferred side of Bangalore.
+          </p>
+        </article>
+        <article class="detail-card">
+          <span class="detail-tag">Step 02</span>
+          <h3>Document &amp; Cost Clarity</h3>
+          <p>
+            Review title, khata, encumbrance certificate, and approved plan details openly — with
+            independent legal verification encouraged before commitment.
+          </p>
+        </article>
+        <article class="detail-card">
+          <span class="detail-tag">Step 03</span>
+          <h3>Handover &amp; Post-Sale Care</h3>
+          <p>
+            Smooth registration, key and document handover, plus continued support for khata
+            transfer or getting started with home construction.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-band-inner">
+      <div>
+        <h2>Ready to plan your site visit?</h2>
+        <p>
+          Speak directly with our Bangalore team to schedule a guided visit at a time that suits
+          your family.
+        </p>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-gold" href="/contact">Book a Site Visit</a>
+        <a class="btn btn-outline" href="/why-us">See Why Buyers Trust Us</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

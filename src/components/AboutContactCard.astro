@@ -1,0 +1,45 @@
+---
+interface Props {
+  headingTag?: 'h2' | 'h3';
+}
+
+const { headingTag = 'h2' } = Astro.props;
+const NameTag = headingTag;
+
+const leaders = [
+  {
+    initial: 'S',
+    role: 'CEO',
+    name: 'Shivu Kumar S',
+    ariaLabel: 'CEO Shivu Kumar S direct contact details',
+  },
+  {
+    initial: 'H',
+    role: 'MD Founder',
+    name: 'Harish Raja',
+    ariaLabel: 'MD Founder Harish Raja direct contact details',
+  },
+];
+---
+
+<div class="about-cards-grid" aria-label="Leadership contacts">
+  {
+    leaders.map((person) => (
+      <div class="founder-monogram-card">
+        <div class="founder-monogram-badge" aria-hidden="true">
+          {person.initial}
+        </div>
+        <div class="founder-identity">
+          <p class="founder-monogram-role">{person.role}</p>
+          <NameTag class="founder-monogram-name">{person.name}</NameTag>
+          <p class="founder-monogram-company">Global Brand Creaters</p>
+        </div>
+        <ul class="founder-contact-list" aria-label={person.ariaLabel}>
+          <li><a href="tel:+917760519928">7760519928</a></li>
+          <li><a href="tel:+917676581049">+91 76765 81049</a></li>
+          <li><a href="mailto:help@globalbrandcreater.com">help@globalbrandcreater.com</a></li>
+        </ul>
+      </div>
+    ))
+  }
+</div>

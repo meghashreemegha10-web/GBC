@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import '../styles/animations/locations.css';
+---
+
+<BaseLayout
+  title="Locations Across Bangalore | Global Brand Creaters"
+  description="Explore where Global Brand Creaters operates across Bangalore — with a strong focus on East Bangalore (Whitefield, KR Puram) as well as North, South, and West Bangalore."
+>
+  <PageHero
+    current="Locations"
+    eyebrow="Where we work"
+    title="North, South, East & West Bangalore"
+    lead="We guide homebuyers and plot investors across every side of Bangalore, with our deepest day-to-day focus on East Bangalore’s growth corridors."
+    image="/images/property-internal-road.jpg"
+    imageAlt="Tree-lined residential layout road in Bengaluru"
+  />
+
+  <section class="section locations">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">City coverage</p>
+        <h2>Four sides of Bangalore, tailored to your requirement</h2>
+        <p class="section-lead">
+          Whether you are looking for residential plots, independent villas, or under-construction
+          homes, we help you shortlist localities based on access, infrastructure, and clear
+          documentation.
+        </p>
+      </div>
+      <div class="location-grid">
+        <article class="location-card featured">
+          <span class="loc-badge">Strong focus</span>
+          <h3>East Bangalore</h3>
+          <p>
+            Our primary focus — corridors such as Whitefield, KR Puram, and the wider eastern
+            growth belt where family demand, tech hubs, and expanding infrastructure continue to
+            shape long-term residential opportunities.
+          </p>
+        </article>
+        <article class="location-card">
+          <h3>North Bangalore</h3>
+          <p>
+            Areas around Hebbal, Yelahanka, and the northern approaches — suited for buyers
+            exploring plotted developments and modern residential communities with airport corridor
+            connectivity.
+          </p>
+        </article>
+        <article class="location-card">
+          <h3>South &amp; South-East Bangalore</h3>
+          <p>
+            Active projects in <strong>Suragajakkanahalli (Anekal Rd • ₹3,999/sq ft)</strong>,{' '}
+            <strong>Mylasandra (Beguru • ₹7,999/sq ft)</strong>,{' '}
+            <strong>Yelenahalli — Druthi Nice City (₹9,999/sq ft)</strong>, and ready 2 &amp; 3 BHK
+            flats at <strong>Thalaghattapura, Kanakapura Rd (₹1.2 Cr)</strong>.
+          </p>
+        </article>
+        <article class="location-card">
+          <h3>West Bangalore</h3>
+          <p>
+            Western localities and connecting corridors — offering balanced neighbourhood living,
+            practical access, and carefully vetted plots or finished homes.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--off-white);">
+    <div class="container split-feature">
+      <figure class="split-media" data-lightbox>
+        <img
+          src="/images/projects/suragajakkanahalli-road.jpg"
+          alt="Suragajakkanahalli wide concrete avenue and plotted layout in South-East Bengaluru"
+        />
+        <figcaption>Suragajakkanahalli Layout — Concrete internal avenue &amp; DC conversion plots</figcaption>
+      </figure>
+      <div class="split-copy">
+        <p class="eyebrow">East &amp; South Growth Corridors</p>
+        <h2>Ready plots and turnkey construction across key growth belts</h2>
+        <p>
+          Alongside our East Bangalore base in Whitefield and KR Puram, our South &amp; South-East
+          Bengaluru corridors link Bommasandra Yellow Line Metro, NICE Road, Begur, Electronic City,
+          and Kanakapura Road.
+        </p>
+        <ul class="proof-list">
+          <li>Suragajakkanahalli (Anekal Rd) — ₹3,999/sq ft • DC Conversion &amp; E-Khata</li>
+          <li>Mylasandra (Beguru) — 1,500 sq ft BBMP-limit sites at ₹7,999/sq ft</li>
+          <li>Druthi Nice City (Yelenahalli) — ₹9,999/sq ft near Ekya School</li>
+          <li>Kanakapura Rd (Thalaghattapura) — ₹1.2 Cr ready 2 &amp; 3 BHK flats</li>
+        </ul>
+        <p class="section-foot-link">
+          <a class="text-link" href="/properties">Compare all active projects →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-band-inner">
+      <div>
+        <h2>Not sure which side of Bangalore fits your budget?</h2>
+        <p>
+          Share your preferred budget and property type, and we will walk you through realistic
+          corridor options and arrange guided site visits.
+        </p>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-gold" href="/contact">Book a Site Visit</a>
+        <a class="btn btn-outline" href="/packages">Construction Packages</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

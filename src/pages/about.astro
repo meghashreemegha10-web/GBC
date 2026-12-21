@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import AboutContactCard from '../components/AboutContactCard.astro';
+import '../styles/animations/about.css';
+---
+
+<BaseLayout
+  title="About Us | Global Brand Creaters Bangalore"
+  description="Learn about Global Brand Creaters and Global Brand Creater in Bangalore Property Sales and Construction across East, North, South, and West Bangalore."
+>
+  <PageHero
+    current="About"
+    eyebrow="About Leadership"
+    title="9+ years in Bangalore real estate"
+    lead="Experience built by walking sites, verifying construction quality, and guiding homebuyers across Bengaluru's growth corridors."
+    image="/images/heroes/hero-why-us.jpg"
+    imageAlt="Architectural blueprints, house keys, and consultation portfolio in Bengaluru"
+  />
+
+  <section class="section about">
+    <div class="container about-grid">
+      <AboutContactCard headingTag="h2" />
+      <div class="about-copy">
+        <p class="eyebrow">Experience &amp; focus</p>
+        <h2>Property sales &amp; construction insight under one roof.</h2>
+        <p>
+          CEO <strong>Shivu Kumar S</strong> and MD Founder <strong>Harish Raja</strong> bring{' '}
+          <strong>Global Brand Creater in Property Sales and Construction</strong> — walking
+          sites personally, checking layouts, and staying close to how Bengaluru’s residential
+          corridors actually develop.
+        </p>
+        <p>
+          Global Brand Creaters operates across <strong>North, South, East and West Bangalore</strong>,
+          with strong active depth across East and South Bengaluru growth belts where families and
+          plot buyers invest next.
+        </p>
+        <ul class="proof-list">
+          <li>Hands-on site visits and clear walkthroughs</li>
+          <li>Local expertise across Bangalore’s four sides</li>
+          <li>Extra depth in East Bangalore growth areas</li>
+          <li>A professional, trustworthy, success-driven approach</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--white);">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Why construction background matters</p>
+        <h2>Practical guidance beyond a sales pitch</h2>
+        <p class="section-lead">
+          Having worked hands-on in both sales and construction helps buyers spot real value on
+          land, layout planning, and finished builds.
+        </p>
+      </div>
+      <div class="detail-grid two-col">
+        <article class="detail-card">
+          <span class="detail-tag">Ground Reality</span>
+          <h3>Understanding Land &amp; Layouts</h3>
+          <p>
+            From checking physical plot boundaries and road widths to assessing drainage and
+            surroundings, practical field experience makes site visits far more informative.
+          </p>
+        </article>
+        <article class="detail-card">
+          <span class="detail-tag">Long-Term View</span>
+          <h3>Supporting From Plot to Home</h3>
+          <p>
+            Whether a buyer wants a ready villa today or a plot to build on later, construction
+            familiarity helps answer questions about buildability, structure, and next steps.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-band-inner">
+      <div>
+        <h2>Explore our coverage across Bangalore</h2>
+        <p>
+          See where we operate on the interactive map or reach out directly to discuss your
+          property search.
+        </p>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-gold" href="/map">View Coverage Map</a>
+        <a class="btn btn-outline" href="/contact">Book a Site Visit</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

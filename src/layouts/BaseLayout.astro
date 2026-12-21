@@ -1,0 +1,229 @@
+---
+import '../styles/styles.css';
+import { ClientRouter } from 'astro:transitions';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Global Brand Creaters | Trusted Real Estate Partner Across Bangalore',
+  description = 'Global Brand Creaters — Trusted Real Estate Partner Across Bangalore. Properties across East, North, South and West Bangalore with a strong focus on East Bangalore.',
+} = Astro.props;
+
+const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
+
+const pageAnimMap: Record<string, string> = {
+  '/': 'home-rise',
+  '/locations': 'locations-slide',
+  '/why-us': 'why-pop',
+  '/properties': 'properties-curtain',
+  '/packages': 'packages-cascade',
+  '/moments': 'moments-tilt',
+  '/team': 'team-focus',
+  '/about': 'about-editorial',
+  '/map': 'map-zoom',
+  '/contact': 'contact-glide',
+};
+
+const pageAnim = pageAnimMap[currentPath] || 'home-rise';
+
+const navItems = [
+  { label: 'Home', href: '/' },
+  { label: 'Locations', href: '/locations' },
+  { label: 'Why Us', href: '/why-us' },
+  { label: 'Properties', href: '/properties' },
+  { label: 'Packages', href: '/packages' },
+  { label: 'Moments', href: '/moments' },
+  { label: 'Team', href: '/team' },
+  { label: 'About', href: '/about' },
+  { label: 'Map', href: '/map' },
+  { label: 'Contact', href: '/contact' },
+];
+
+const waHref =
+  "https://wa.me/917760519928?text=Hi%20Global%20Brand%20Creaters%2C%20I%27m%20interested%20in%20a%20property%20in%20Bangalore";
+
+const schemaLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'RealEstateAgent',
+  name: 'Global Brand Creaters',
+  url: 'https://headless-rrvnoajzdqm-globalbrandcreater-1412.wix-site-host.com/',
+  image: '/images/og-image-20261125.jpg',
+  logo: '/images/logo-footer-20261125.png',
+  telephone: ['+917760519928', '+918892439063'],
+  areaServed: 'Bengaluru',
+});
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" href="/images/favicon-20261125.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32-20261125.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48-20261125.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192-20261125.png" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-20261125.png" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/images/og-image-20261125.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/images/og-image-20261125.jpg" />
+    <script type="application/ld+json" set:html={schemaLd} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <ClientRouter />
+  </head>
+  <body data-page-anim={pageAnim}>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Global Brand Creaters home">
+          <img
+            class="brand-logo"
+            src="/images/logo-header-20261125.png"
+            alt="Global Brand Creaters logo"
+            width="400"
+            height="308"
+          />
+          <span class="brand-text">
+            <strong>Global Brand Creaters</strong>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          {
+            navItems.map((item) => (
+              <a
+                href={item.href}
+                aria-current={currentPath === item.href ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))
+          }
+          <a class="btn btn-gold btn-sm header-cta" href="/contact">Book a Site Visit</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="footer-logo-link" href="/" aria-label="Global Brand Creaters home">
+            <img
+              class="footer-logo"
+              src="/images/logo-footer-20261125.png"
+              alt="Global Brand Creaters"
+              width="800"
+              height="616"
+            />
+          </a>
+          <p>Trusted Real Estate Partner Across Bangalore</p>
+          <p class="footer-city">Bangalore</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <p class="footer-heading">Explore</p>
+          {
+            navItems.map((item) => (
+              <a
+                href={item.href}
+                aria-current={currentPath === item.href ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))
+          }
+        </nav>
+        <div class="footer-contact">
+          <p class="footer-heading">Connect</p>
+          <p class="footer-phones">
+            <a href="tel:+917760519928">+91 77605 19928</a>
+            <a href="tel:+918892439063">+91 88924 39063</a>
+            <a
+              class="footer-ig-link"
+              href="https://www.instagram.com/globalbrandcreator/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram · @globalbrandcreator
+            </a>
+          </p>
+          <p class="footer-wa">
+            <a
+              class="btn btn-wa btn-sm"
+              href={waHref}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  fill="currentColor"
+                  d="M12 2.5c-5.2 0-9.4 3.9-9.4 8.7 0 2.6 1.2 4.9 3.2 6.5l-.9 3.6 3.9-2c1 .3 2.1.5 3.2.5 5.2 0 9.4-3.9 9.4-8.7S17.2 2.5 12 2.5z"
+                ></path>
+                <circle cx="7.8" cy="11.2" r="1.3" fill="#1ea952"></circle>
+                <circle cx="12" cy="11.2" r="1.3" fill="#1ea952"></circle>
+                <circle cx="16.2" cy="11.2" r="1.3" fill="#1ea952"></circle>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </p>
+        </div>
+        <p class="footer-copy">© 2026 Global Brand Creaters. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox-close" aria-label="Close image">×</button>
+      <img src="" alt="" />
+      <p class="lightbox-caption"></p>
+    </div>
+
+    <a
+      class="wa-float"
+      href={waHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Global Brand Creaters on WhatsApp"
+    >
+      <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path
+          fill="currentColor"
+          d="M12 2.5c-5.2 0-9.4 3.9-9.4 8.7 0 2.6 1.2 4.9 3.2 6.5l-.9 3.6 3.9-2c1 .3 2.1.5 3.2.5 5.2 0 9.4-3.9 9.4-8.7S17.2 2.5 12 2.5z"
+        ></path>
+        <circle cx="7.8" cy="11.2" r="1.3" fill="#1ea952"></circle>
+        <circle cx="12" cy="11.2" r="1.3" fill="#1ea952"></circle>
+        <circle cx="16.2" cy="11.2" r="1.3" fill="#1ea952"></circle>
+      </svg>
+      <span class="wa-float-label">Chat on WhatsApp</span>
+    </a>
+
+    <script is:inline src="/js/main.js?v=20261210b"></script>
+    <script is:inline src="/js/ig-gallery.js?v=20261210b" defer></script>
+  </body>
+</html>

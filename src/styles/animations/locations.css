@@ -1,0 +1,127 @@
+/* Locations (/locations) — Compass horizontal corridor sweep & directional card glide */
+/* Locations (/locations) — Bold corridor slide, floating hero card & gold sweep */
+body[data-page-anim="locations-slide"] main {
+  animation: locationsSlideLeft 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="locations-slide"] .page-hero-copy>* {
+  animation: locationsSlideLeft 0.68s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: locationsSlideLeft 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="locations-slide"] .page-hero-copy>*:nth-child(2) {
+  animation-delay: 0.08s;
+  animation-delay: 0.12s;
+}
+
+body[data-page-anim="locations-slide"] .page-hero-copy>*:nth-child(3) {
+  animation-delay: 0.16s;
+  animation-delay: 0.24s;
+}
+
+body[data-page-anim="locations-slide"] .page-hero-copy>*:nth-child(4) {
+  animation-delay: 0.24s;
+  animation-delay: 0.36s;
+}
+
+body[data-page-anim="locations-slide"] .page-hero-card {
+  animation: locationsSlideRight 0.78s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+  animation: locationsSlideRight 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both,
+    locationsFloat 6s ease-in-out 1.2s infinite;
+}
+
+body[data-page-anim="locations-slide"] .reveal:not(.is-visible):nth-child(odd) {
+  transform: translateX(-64px);
+  transition-duration: 0.72s;
+  transform: translateX(-85px);
+  transition-duration: 0.85s;
+}
+
+body[data-page-anim="locations-slide"] .reveal:not(.is-visible):nth-child(even) {
+  transform: translateX(64px);
+  transition-duration: 0.72s;
+  transform: translateX(85px);
+  transition-duration: 0.85s;
+}
+
+body[data-page-anim="locations-slide"] .location-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+body[data-page-anim="locations-slide"] .location-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+  background: linear-gradient(90deg, var(--gold), var(--gold-soft), var(--gold));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-page-anim="locations-slide"] .location-card:hover {
+  transform: translateX(8px);
+  transform: translateX(10px);
+}
+
+body[data-page-anim="locations-slide"] .location-card:hover::before {
+  transform: scaleX(1);
+}
+
+@keyframes locationsSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-52px);
+    transform: translateX(-76px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes locationsSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(52px);
+    transform: translateX(76px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes locationsFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body[data-page-anim="locations-slide"] .page-hero-copy>*,
+  body[data-page-anim="locations-slide"] .page-hero-card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  body[data-page-anim="locations-slide"] .location-card::before {
+    transition: none;
+  }
+}

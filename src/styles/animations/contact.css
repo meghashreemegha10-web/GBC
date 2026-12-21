@@ -1,0 +1,99 @@
+/* Contact (/contact) — Opposing split-screen glide & continuous CTA gold sheen */
+body[data-page-anim="contact-glide"] main {
+  animation: contactSlideInRight 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="contact-glide"] .page-hero-copy>* {
+  animation: contactFastRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="contact-glide"] .page-hero-copy>*:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+body[data-page-anim="contact-glide"] .page-hero-copy>*:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+body[data-page-anim="contact-glide"] .page-hero-copy>*:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+body[data-page-anim="contact-glide"] .page-hero-card {
+  animation: contactSlideInRight 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+body[data-page-anim="contact-glide"] .reveal:not(.is-visible) {
+  transform: translateY(44px) scale(0.94);
+  transition-duration: 0.8s;
+}
+
+body[data-page-anim="contact-glide"] .contact-intro.reveal:not(.is-visible) {
+  transform: translateX(-85px);
+}
+
+body[data-page-anim="contact-glide"] .contact-form.reveal:not(.is-visible) {
+  transform: translateX(85px);
+}
+
+body[data-page-anim="contact-glide"] .contact-form .btn-gold {
+  position: relative;
+  overflow: hidden;
+}
+
+body[data-page-anim="contact-glide"] .contact-form .btn-gold::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.42) 50%, transparent 75%);
+  transform: translateX(-110%);
+  animation: contactBtnSheen 3.4s ease-in-out 0.8s infinite;
+}
+
+@keyframes contactFastRise {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes contactSlideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(72px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes contactBtnSheen {
+
+  0%,
+  55% {
+    transform: translateX(-110%);
+  }
+
+  100% {
+    transform: translateX(110%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body[data-page-anim="contact-glide"] .page-hero-copy>*,
+  body[data-page-anim="contact-glide"] .page-hero-card,
+  body[data-page-anim="contact-glide"] .contact-form .btn-gold::after {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

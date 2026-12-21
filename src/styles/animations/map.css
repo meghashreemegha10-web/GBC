@@ -1,0 +1,77 @@
+/* Map (/map) — Radar zoom-lock entrance & continuous gold sonar ring pulse */
+body[data-page-anim="map-zoom"] main {
+  animation: mapRadarLock 0.72s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+
+body[data-page-anim="map-zoom"] .page-hero-copy>*,
+body[data-page-anim="map-zoom"] .page-hero-card {
+  animation: mapRadarLock 0.95s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+
+body[data-page-anim="map-zoom"] .page-hero-copy>*:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+body[data-page-anim="map-zoom"] .page-hero-copy>*:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+body[data-page-anim="map-zoom"] .page-hero-copy>*:nth-child(4) {
+  animation-delay: 0.36s;
+}
+
+body[data-page-anim="map-zoom"] .reveal:not(.is-visible) {
+  transform: scale(0.72);
+  filter: blur(4px);
+  transition-duration: 0.9s;
+  transition-timing-function: cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+
+body[data-page-anim="map-zoom"] .map-embed {
+  animation: mapSonarPulse 3.6s ease-in-out 0.9s infinite;
+}
+
+body[data-page-anim="map-zoom"] .page-hero-card {
+  animation: mapRadarLock 0.95s cubic-bezier(0.2, 0.9, 0.25, 1) both,
+    mapSonarPulse 3.6s ease-in-out 1s infinite;
+}
+
+@keyframes mapRadarLock {
+  0% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+
+  70% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes mapSonarPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 18px 42px rgba(7, 20, 38, 0.14), 0 0 0 0 rgba(201, 162, 39, 0.36);
+  }
+
+  50% {
+    box-shadow: 0 22px 48px rgba(7, 20, 38, 0.18), 0 0 0 12px rgba(201, 162, 39, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body[data-page-anim="map-zoom"] .page-hero-copy>*,
+  body[data-page-anim="map-zoom"] .page-hero-card,
+  body[data-page-anim="map-zoom"] .map-embed {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

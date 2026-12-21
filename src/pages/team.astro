@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import '../styles/animations/team.css';
+---
+
+<BaseLayout
+  title="Happy Team | Global Brand Creaters Bangalore"
+  description="Meet the on-ground approach of Global Brand Creaters — plan reviews, site walks, and collaborative client support across Bangalore."
+>
+  <PageHero
+    current="Team"
+    eyebrow="Happy Team"
+    title="A culture built on site walks & shared wins"
+    lead="Behind every clear recommendation is practical groundwork — reviewing plans in the office and walking sites across Bangalore."
+    image="/images/team-celebration.jpg"
+    imageAlt="Advisory team reviewing printed layout maps and property brochures around a wooden office table"
+  />
+
+  <section class="section team">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">How we work together</p>
+        <h2>In the office and on the ground</h2>
+        <p class="section-lead callout">
+          Representative — replace with your team photos. Placeholders only; no employee names
+          invented.
+        </p>
+      </div>
+      <div class="team-grid">
+        <figure class="team-card wide" data-lightbox>
+          <img
+            src="/images/team-celebration.jpg"
+            alt="Team reviewing site plans and brochures together in the office"
+            width="1152"
+            height="864"
+            loading="lazy"
+          />
+          <figcaption>Plan review together · Representative — replace with your team photos</figcaption>
+        </figure>
+        <figure class="team-card" data-lightbox>
+          <img
+            src="/images/team-site-walkthrough.jpg"
+            alt="Team walking a Bangalore construction site with blueprints and tablet"
+            width="1152"
+            height="864"
+            loading="lazy"
+          />
+          <figcaption>On-site walkthrough · Representative — replace with your team photos</figcaption>
+        </figure>
+        <aside class="team-pillar-card">
+          <span class="loc-badge">Our Everyday Standard</span>
+          <h3>Site reality first, clear advice always</h3>
+          <ul class="team-pillar-list">
+            <li>Punctual, unhurried site walkthroughs across East, North, South &amp; West</li>
+            <li>Plain-language review of documents, roads, and layout boundaries</li>
+            <li>One local team reachable before booking and after registration</li>
+          </ul>
+          <a class="team-pillar-cta" href="/contact">Plan a site walkthrough →</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--off-white);">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Team values</p>
+        <h2>What clients notice when working with us</h2>
+        <p class="section-lead">
+          We keep advice straightforward, site visits punctual, and follow-up dependable even after
+          registration.
+        </p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-tag">Preparation</span>
+          <h3>Plan &amp; Paperwork Review</h3>
+          <p>
+            Before taking buyers to a site, we check layout drawings, dimensions, and key papers so
+            visits stay focused and productive.
+          </p>
+        </article>
+        <article class="detail-card">
+          <span class="detail-tag">Fieldwork</span>
+          <h3>Hands-On Site Walkthroughs</h3>
+          <p>
+            We walk boundaries, approach roads, and construction stages with you directly on the
+            ground rather than relying only on brochures.
+          </p>
+        </article>
+        <article class="detail-card">
+          <span class="detail-tag">Continuity</span>
+          <h3>Same Team After the Sale</h3>
+          <p>
+            Whether you need help with post-registration queries or planning next steps on a plot,
+            you stay connected with the same people.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="container cta-band-inner">
+      <div>
+        <h2>Want to meet us on site?</h2>
+        <p>
+          Get to know our founder’s 9+ years of Bangalore experience or schedule a site visit with
+          our team.
+        </p>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-gold" href="/about">About the Founder</a>
+        <a class="btn btn-outline" href="/contact">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

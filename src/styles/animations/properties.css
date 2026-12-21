@@ -1,0 +1,110 @@
+/* Properties (/properties) — Architectural curtain unveil & showcase zoom settle */
+/* Properties (/properties) — Bold architectural curtain unveil & breathing showcase */
+body[data-page-anim="properties-curtain"] main {
+  animation: propertiesCurtainText 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+body[data-page-anim="properties-curtain"] .page-hero-copy>* {
+  animation: propertiesCurtainText 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: propertiesCurtainText 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+body[data-page-anim="properties-curtain"] .page-hero-copy>*:nth-child(2) {
+  animation-delay: 0.08s;
+  animation-delay: 0.12s;
+}
+
+body[data-page-anim="properties-curtain"] .page-hero-copy>*:nth-child(3) {
+  animation-delay: 0.16s;
+  animation-delay: 0.24s;
+}
+
+body[data-page-anim="properties-curtain"] .page-hero-copy>*:nth-child(4) {
+  animation-delay: 0.24s;
+  animation-delay: 0.36s;
+}
+
+body[data-page-anim="properties-curtain"] .page-hero-card {
+  animation: propertiesCurtainFrame 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+  animation: propertiesCurtainFrame 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+body[data-page-anim="properties-curtain"] .reveal:not(.is-visible) {
+  clip-path: inset(0 0 100% 0);
+  transform: translateY(28px);
+  transition-duration: 0.82s;
+  transform: translateY(38px);
+  transition-duration: 0.95s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body[data-page-anim="properties-curtain"] .project-showcase-card img {
+  transform: scale(1.08);
+  transition: transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+  animation: propertiesImgBreathe 14s ease-in-out infinite alternate;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body[data-page-anim="properties-curtain"] .project-showcase-card.is-visible img {
+  transform: scale(1);
+}
+
+body[data-page-anim="properties-curtain"] .project-showcase-card:hover img {
+  transform: scale(1.04);
+  transform: scale(1.06);
+}
+
+@keyframes propertiesCurtainText {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(18px);
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
+@keyframes propertiesCurtainFrame {
+  from {
+    opacity: 0;
+    clip-path: inset(40% 0 0 0);
+    transform: translateY(28px) scale(1.04);
+    clip-path: inset(55% 0 0 0);
+    transform: translateY(34px) scale(1.06);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
+@keyframes propertiesImgBreathe {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.045);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body[data-page-anim="properties-curtain"] main,
+  body[data-page-anim="properties-curtain"] .page-hero-copy>*,
+  body[data-page-anim="properties-curtain"] .page-hero-card,
+  body[data-page-anim="properties-curtain"] .project-showcase-card img {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+    animation: none;
+  }
+}

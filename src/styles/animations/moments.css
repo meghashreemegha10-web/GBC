@@ -1,0 +1,85 @@
+/* Moments (/moments) — Polaroid drop-swing & gentle gallery float */
+body[data-page-anim="moments-tilt"] main {
+  animation: momentsDropText 0.68s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="moments-tilt"] .page-hero-copy>* {
+  animation: momentsDropText 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body[data-page-anim="moments-tilt"] .page-hero-copy>*:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+body[data-page-anim="moments-tilt"] .page-hero-copy>*:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+body[data-page-anim="moments-tilt"] .page-hero-copy>*:nth-child(4) {
+  animation-delay: 0.36s;
+}
+
+body[data-page-anim="moments-tilt"] .page-hero-card {
+  animation: momentsPhotoSwing 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+body[data-page-anim="moments-tilt"] .reveal:not(.is-visible):nth-child(odd) {
+  transform: translateY(48px) rotate(-7deg) scale(0.84);
+  transition-duration: 0.95s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-page-anim="moments-tilt"] .reveal:not(.is-visible):nth-child(even) {
+  transform: translateY(48px) rotate(7deg) scale(0.84);
+  transition-duration: 0.95s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-page-anim="moments-tilt"] .moment-card,
+body[data-page-anim="moments-tilt"] .gallery-item {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s ease;
+}
+
+body[data-page-anim="moments-tilt"] .moment-card:hover,
+body[data-page-anim="moments-tilt"] .gallery-item:hover {
+  transform: rotate(-1.8deg) translateY(-8px) scale(1.02);
+}
+
+@keyframes momentsDropText {
+  from {
+    opacity: 0;
+    transform: translateY(-28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes momentsPhotoSwing {
+  0% {
+    opacity: 0;
+    transform: translateY(42px) rotate(7deg) scale(0.86);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateY(-6px) rotate(-1.6deg) scale(1.015);
+  }
+
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  body[data-page-anim="moments-tilt"] .page-hero-copy>*,
+  body[data-page-anim="moments-tilt"] .page-hero-card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

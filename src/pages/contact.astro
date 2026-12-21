@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import ContactSection from '../components/ContactSection.astro';
+import '../styles/animations/contact.css';
+---
+
+<BaseLayout
+  title="Contact & Book a Site Visit | Global Brand Creaters Bangalore"
+  description="Contact Global Brand Creaters to book a property site visit in East, North, South, or West Bangalore. Call +91 77605 19928 / +91 88924 39063 or chat on WhatsApp."
+>
+  <PageHero
+    current="Contact"
+    eyebrow="Get in Touch"
+    title="Schedule your guided visit in Bangalore"
+    lead="Tell us your budget, preferred side of Bangalore, and property type — and we will coordinate a clear, unhurried site visit."
+    image="/images/contact-consultation.jpg"
+    imageAlt="Bengaluru property advisor meeting with a couple at a wooden office desk to discuss site visits"
+  />
+
+  <ContactSection />
+
+  <section class="section" style="background: var(--off-white);">
+    <div class="container split-feature reverse">
+      <figure class="split-media" data-lightbox>
+        <img
+          src="/images/handover-keys-moment.jpg"
+          alt="Real estate advisor meeting homebuyers on front steps in Bangalore"
+          width="1152"
+          height="864"
+        />
+        <figcaption>Guided site visits &amp; transparent handover support</figcaption>
+      </figure>
+      <div class="split-copy">
+        <p class="eyebrow">Before your visit</p>
+        <h2>What helps us prepare the right options for you</h2>
+        <p>
+          Sharing a few quick details when you call or message on WhatsApp saves time and keeps
+          site visits focused on properties that genuinely fit.
+        </p>
+        <ul class="proof-list">
+          <li>Preferred side of Bangalore (East, North, South, or West)</li>
+          <li>Property preference (plotted layout, villa, or under-construction)</li>
+          <li>Approximate budget range including registration</li>
+          <li>Preferred day or weekend slot for an in-person walkthrough</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

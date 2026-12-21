@@ -1,0 +1,263 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import '../styles/animations/packages.css';
+
+interface PackageGroup {
+  heading: string;
+  items: { label: string; value: string }[];
+}
+
+interface ConstructionPackage {
+  tag: string;
+  name: string;
+  subtitle: string;
+  featured?: boolean;
+  groups: PackageGroup[];
+}
+
+const packages: ConstructionPackage[] = [
+  {
+    tag: 'Essential Build',
+    name: 'Standard Package',
+    subtitle: 'Dependable RCC & branded finish specifications for practical residential builds.',
+    groups: [
+      {
+        heading: 'Structure',
+        items: [
+          { label: 'Cement', value: 'Penna / Maha / Coromandel (53 Grade)' },
+          { label: 'Steel', value: 'Gopal / Pulket TMT' },
+          { label: 'Masonry', value: '6" & 4" solid concrete blocks, 20mm & 40mm aggregates' },
+          { label: 'Ceiling Height', value: '10 ft (FFL to FFL)' },
+        ],
+      },
+      {
+        heading: 'Kitchen & Bathroom',
+        items: [
+          { label: 'Kitchen Tiles & Sink', value: 'Wall tiles up to ₹40/sq ft (2 ft), 40mm slab, Ruhe SS sink (₹5,000)' },
+          { label: 'Bathroom & Plumbing', value: 'Tiles up to ₹40/sq ft (7 ft), waterproof PVC doors, Avonplus CPVC/PVC' },
+          { label: 'Sanitary & CP', value: 'Cera fittings' },
+        ],
+      },
+      {
+        heading: 'Doors, Windows & Finishes',
+        items: [
+          { label: 'Doors', value: 'Teak main frame + veneer shutter; Red Sal Wood internal frames + flush doors' },
+          { label: 'Windows & Locks', value: '2.5-track UPVC with mosquito net; Europa locks' },
+          { label: 'Flooring & Paint', value: 'Anti-skid tiles up to ₹40/sq ft; Asian Ace (ext.) & Tractor Emulsion (int.)' },
+        ],
+      },
+      {
+        heading: 'Electrical & Utilities',
+        items: [
+          { label: 'Switches & Wiring', value: 'Anchor Roma switches & Anchor fireproof wires' },
+          { label: 'Storage & Metalwork', value: 'Sintex double-layer 1,000L OHT, 7,000L sump, MS railing, MS grills (₹150/sq ft)' },
+        ],
+      },
+    ],
+  },
+  {
+    tag: 'Balanced Upgrade',
+    name: 'Classic Package',
+    subtitle: 'Upgraded steel, Burma Teak entry door, Hindware fixtures, and higher finish allowances.',
+    groups: [
+      {
+        heading: 'Structure',
+        items: [
+          { label: 'Cement', value: 'ACC / Ramco (53 Grade)' },
+          { label: 'Steel', value: 'Meekanshi / Sunvick / Kamadhenu TMT' },
+          { label: 'Masonry', value: '6" & 4" solid concrete blocks, 20mm & 40mm aggregates' },
+          { label: 'Ceiling Height', value: '10 ft (FFL to FFL)' },
+        ],
+      },
+      {
+        heading: 'Kitchen & Bathroom',
+        items: [
+          { label: 'Kitchen Tiles & Sink', value: 'Wall tiles up to ₹60/sq ft (2 ft), 40mm slab, Ruhe SS sink (₹7,000)' },
+          { label: 'Bathroom & Plumbing', value: 'Tiles up to ₹60/sq ft (7 ft), WPC waterproof doors, Astral CPVC/PVC' },
+          { label: 'Sanitary & CP', value: 'Hindware fittings' },
+        ],
+      },
+      {
+        heading: 'Doors, Windows & Finishes',
+        items: [
+          { label: 'Doors', value: 'Burma Teak main frame & shutter; Red Sal Wood frames + laminated flush doors' },
+          { label: 'Windows & Locks', value: '3-track UPVC with mosquito net; Godrej locks' },
+          { label: 'Flooring & Paint', value: 'Anti-skid tiles up to ₹60/sq ft; Asian Apex (ext.) & Tractor Emulsion (int.)' },
+        ],
+      },
+      {
+        heading: 'Electrical & Utilities',
+        items: [
+          { label: 'Switches & Wiring', value: 'GM Modular switches & Finolex fireproof wires' },
+          { label: 'Storage & Metalwork', value: 'Sintex double-layer 1,500L OHT, 10,000L sump, SS railing, MS grills (₹150/sq ft)' },
+        ],
+      },
+    ],
+  },
+  {
+    tag: 'Best Value + Interior',
+    name: 'Premium Package',
+    subtitle: 'Turnkey specification with UltraTech/Birla, Tata/JSW steel, Jaquar/Cera, and interior woodwork.',
+    featured: true,
+    groups: [
+      {
+        heading: 'Structure',
+        items: [
+          { label: 'Cement', value: 'Birla / UltraTech (53 Grade)' },
+          { label: 'Steel', value: 'Tata / JSW TMT' },
+          { label: 'Masonry', value: '6" & 4" solid concrete blocks, 20mm & 40mm aggregates' },
+          { label: 'Ceiling Height', value: '10 ft (FFL to FFL)' },
+        ],
+      },
+      {
+        heading: 'Kitchen & Bathroom',
+        items: [
+          { label: 'Kitchen Tiles & Sink', value: 'Wall tiles up to ₹80/sq ft (2 ft), 40mm slab, Ruhe SS sink (₹9,000)' },
+          { label: 'Bathroom & Plumbing', value: 'Tiles up to ₹80/sq ft (7 ft), WPC doors, Astral / equiv. CPVC pipes' },
+          { label: 'Sanitary & CP', value: 'Cera / Jaquar fittings' },
+        ],
+      },
+      {
+        heading: 'Doors, Windows & Finishes',
+        items: [
+          { label: 'Doors', value: 'Burma Teak main frame & shutter; Red Sal Wood frames + solid wood internal doors' },
+          { label: 'Windows & Locks', value: 'UPVC or Red Sal Wood windows; Dorsett locks' },
+          { label: 'Flooring & Paint', value: 'Anti-skid tiles up to ₹80/sq ft; Asian Apex Ultimate (ext.) & Premium Emulsion (int.)' },
+        ],
+      },
+      {
+        heading: 'Electrical & Utilities',
+        items: [
+          { label: 'Switches & Wiring', value: 'Legrand switches & Havells fireproof wires' },
+          { label: 'Storage & Metalwork', value: 'Sintex triple-layer 2,000L OHT, 12,000L sump, SS railing, MS grills (₹150/sq ft)' },
+        ],
+      },
+    ],
+  },
+];
+
+const premiumComplimentary = [
+  'UPS provision',
+  'Compound wall',
+  'Parapet wall',
+  'CCTV provision',
+  'Internet connection provision',
+  'Kitchen loft sajja',
+  'Bedroom loft sajja',
+  'Terrace waterproofing',
+  'Kitchen slab & cabinet',
+  'Wardrobe & TV unit',
+];
+
+const ownerResponsibilities = [
+  { title: 'Water for Construction', detail: 'Continuous water supply arranged at site during the build cycle.' },
+  { title: 'Power Connections', detail: 'Temporary construction power and permanent utility power meters.' },
+  { title: 'Sanitary Line Hookup', detail: 'Permanent sanitary line connection to municipal/layout mains (where applicable).' },
+  { title: 'Curing Equipment', detail: 'Dedicated curing water pump and pipe on site.' },
+];
+---
+
+<BaseLayout
+  title="Construction Packages — Global Brand Creaters"
+  description="Turnkey home construction packages in Bengaluru — compare Standard, Classic, and Premium (with interior) build specifications by Global Brand Creaters."
+>
+  <PageHero
+    current="Packages"
+    eyebrow="Turnkey Home Construction"
+    title="Clear material specs across three construction packages."
+    lead="Compare structural grades, plumbing, woodwork, tile allowances, and electrical brands side-by-side before breaking ground on your plot."
+    image="/images/property-under-construction.jpg"
+    imageAlt="Active Bengaluru RCC structure and red-brick masonry site with verified material grades"
+  />
+
+  <section class="section" aria-label="Construction package comparison">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Build Specifications</p>
+        <h2>Standard, Classic &amp; Premium (with Interior)</h2>
+        <p class="section-lead">
+          Every package uses 10 ft floor-to-floor ceiling height, 6" and 4" solid concrete blocks, 20mm &amp; 40mm
+          aggregates, and transparent brand and price allowances.
+        </p>
+      </div>
+
+      <div class="packages-grid">
+        {packages.map((pkg, idx) => (
+          <article class={`package-card reveal ${pkg.featured ? 'is-featured' : ''}`} data-delay={String(idx * 80)}>
+            <div class="package-head">
+              <span class="detail-tag">{pkg.tag}</span>
+              <h2>{pkg.name}</h2>
+              <p>{pkg.subtitle}</p>
+            </div>
+            <div class="package-groups">
+              {pkg.groups.map((grp) => (
+                <div class="package-group">
+                  <h3>{grp.heading}</h3>
+                  <ul>
+                    {grp.items.map((item) => (
+                      <li>
+                        <strong>{item.label}:</strong> {item.value}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-label="Premium complementary works">
+    <div class="container">
+      <div class="package-bonuses reveal">
+        <p class="eyebrow">Included with Premium Quote Only</p>
+        <h2>10 Complementary Works &amp; Interior Additions</h2>
+        <p>
+          Clients choosing the Premium Package receive these essential compound, waterproofing, smart-wiring, and
+          interior woodwork scope items bundled cleanly into the build.
+        </p>
+        <div class="bonus-pill-grid">
+          {premiumComplimentary.map((item) => (
+            <div class="bonus-pill">{item}</div>
+          ))}
+        </div>
+      </div>
+
+      <div class="section-head reveal" style="margin-top: 2.75rem;">
+        <p class="eyebrow">Terms &amp; Site Readiness</p>
+        <h2>Owner / Client Scope Checklist</h2>
+        <p class="section-lead">Key utilities arranged by the plot owner so execution runs smoothly without delays.</p>
+      </div>
+
+      <div class="detail-grid two-col">
+        {ownerResponsibilities.map((item, idx) => (
+          <article class="detail-card reveal" data-delay={String(idx * 60)}>
+            <span class="detail-tag">Client Scope</span>
+            <h3>{item.title}</h3>
+            <p>{item.detail}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band" aria-label="Request construction estimate">
+    <div class="container cta-band-inner reveal">
+      <div>
+        <p class="eyebrow">Ready to Build?</p>
+        <h2>Request a customized quote for your plot</h2>
+        <p>
+          Share your plot dimensions, location, and preferred package — we’ll walk through site inspection and detailed
+          BOQ milestones.
+        </p>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-gold" href="/contact">Request Build Consultation</a>
+        <a class="btn btn-outline" href="/properties">Explore Plots &amp; Flats</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
