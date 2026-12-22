@@ -1,19 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/p3shvox3shgq/public_html/
-    - /bin/mkdir -p $DEPLOYPATH
-    - /bin/cp -f index.html $DEPLOYPATH
-    - /bin/cp -f gallery.json $DEPLOYPATH
-    - /bin/cp -Rf _astro $DEPLOYPATH
-    - /bin/cp -Rf js $DEPLOYPATH
-    - /bin/cp -Rf images $DEPLOYPATH
-    - /bin/cp -Rf about $DEPLOYPATH
-    - /bin/cp -Rf contact $DEPLOYPATH
-    - /bin/cp -Rf locations $DEPLOYPATH
-    - /bin/cp -Rf map $DEPLOYPATH
-    - /bin/cp -Rf moments $DEPLOYPATH
-    - /bin/cp -Rf packages $DEPLOYPATH
-    - /bin/cp -Rf properties $DEPLOYPATH
-    - /bin/cp -Rf team $DEPLOYPATH
-    - /bin/cp -Rf why-us $DEPLOYPATH
+    - export DEPLOYPATH=/home/p3shvox3shgq/public_html
+    - /bin/cp -f index.html gallery.json $DEPLOYPATH/
+    - /bin/cp -Rf _astro about contact images js locations map moments packages properties team why-us $DEPLOYPATH/
